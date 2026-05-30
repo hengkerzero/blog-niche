@@ -1,0 +1,3 @@
+# Tambahkan baris ads.txt dari Advertica di sini setelah daftar publisher
+# Contoh format:
+# advertica.com, XXXXXXX, DIRECT
